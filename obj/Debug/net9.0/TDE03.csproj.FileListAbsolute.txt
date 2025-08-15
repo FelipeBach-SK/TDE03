@@ -1,0 +1,14 @@
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\bin\Debug\net9.0\TDE03.exe
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\bin\Debug\net9.0\TDE03.deps.json
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\bin\Debug\net9.0\TDE03.runtimeconfig.json
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\bin\Debug\net9.0\TDE03.dll
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\bin\Debug\net9.0\TDE03.pdb
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\obj\Debug\net9.0\TDE03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\obj\Debug\net9.0\TDE03.AssemblyInfoInputs.cache
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\obj\Debug\net9.0\TDE03.AssemblyInfo.cs
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\obj\Debug\net9.0\TDE03.csproj.CoreCompileInputs.cache
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\obj\Debug\net9.0\TDE03.dll
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\obj\Debug\net9.0\refint\TDE03.dll
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\obj\Debug\net9.0\TDE03.pdb
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\obj\Debug\net9.0\TDE03.genruntimeconfig.cache
+C:\Users\Dell G15\Documents\ADS\Des.Back-End\TDE03\obj\Debug\net9.0\ref\TDE03.dll
